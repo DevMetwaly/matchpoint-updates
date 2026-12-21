@@ -1,10 +1,10 @@
 {
- "version": 202612211616,
+ "version": 202612211617,
  "minNative": 2,
- "sha256": "419e7989eb8709a04fcc5c82bae24c4a1e49e37a7435158285c20976ac9ed983",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612211616.zip",
+ "sha256": "e95191f474ceed02edfb0d26bbd2ac90546340ccc5f9a6459e770a9143565c70",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612211617.zip",
  "size": 524625,
- "notes": "First release with automatic updates",
- "published": "2026-12-21T16:16:14.513Z",
- "sig": "MEUCIQD2xwtYD+KS9iQkiSuEpI0C0eYLh8tx8YpbHE5M30wMKgIgVPJipFQ9XqmbmjU6YpiLBVvFwjc00PmKu4wMgmUDWeA="
+ "notes": "Pipeline test",
+ "published": "2026-12-21T16:17:19.420Z",
+ "sig": "MEMCH1ItEmjXYAb6YrxKp5lfiL0sl077aIr65aab0XU1KjsCIDJSnz6vUtmwf4hl36lHT3qe8hTcdVg6SCbB+9tYUJW1"
 }
