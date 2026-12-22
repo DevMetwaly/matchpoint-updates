@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612211906,
+ "version": 202612221119,
  "minNative": 2,
- "sha256": "22604f867794ca379a37d44d1d03fcb851a1c1fa444a27f60c213bffd9e96aa1",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612211906.zip",
- "size": 524646,
- "notes": "Updates per app version",
- "published": "2026-12-21T19:06:45.413Z",
- "sig": "MEUCIA9zWvIFFJMdkn01W3mLDtxG62VWXyzFNVBfQkvhCm15AiEAtbquqaFPaklpS5jkUDaJuf6ATlz/WH2qea1wG/J4euI="
+ "sha256": "58806d51c186d221f4b618a50173d2a168591a2e986ddcc5e7a1d3b53dcf75d9",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612221119.zip",
+ "size": 524660,
+ "notes": "Store prep: phone store build without updater, Huawei square shots, status",
+ "published": "2026-12-22T11:19:27.750Z",
+ "sig": "MEYCIQC9E8KU6ICCOo/YDFX1+dYOnSqRkEk2nL0WSWBFfbtCQQIhAI+96WkJGRfWzQxvvUItAJdjIM2bL5z+7tYApuhZe5zs"
 }
