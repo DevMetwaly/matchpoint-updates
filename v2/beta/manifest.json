@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612221119,
+ "version": 202612221422,
  "minNative": 2,
- "sha256": "58806d51c186d221f4b618a50173d2a168591a2e986ddcc5e7a1d3b53dcf75d9",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612221119.zip",
- "size": 524660,
- "notes": "Store prep: phone store build without updater, Huawei square shots, status",
- "published": "2026-12-22T11:19:27.750Z",
- "sig": "MEYCIQC9E8KU6ICCOo/YDFX1+dYOnSqRkEk2nL0WSWBFfbtCQQIhAI+96WkJGRfWzQxvvUItAJdjIM2bL5z+7tYApuhZe5zs"
+ "sha256": "82e42a9a9c9dccacbe99930d04d739dcc6f18270b8f22a757c2fb007f9ac1164",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612221422.zip",
+ "size": 524829,
+ "notes": "Sync catches up by itself; Wear Engine re-application material",
+ "published": "2026-12-22T14:22:09.550Z",
+ "sig": "MEYCIQDTSpumo5g9yTN4HK+bFLKBsGPe/mf7poi62KYNMsGnmwIhAO/0uNzlw91/QGRUu/AY6qaKRkPKoy5AWb9JqCDW6Ujb"
 }
