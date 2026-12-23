@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612221422,
+ "version": 202612231659,
  "minNative": 2,
- "sha256": "82e42a9a9c9dccacbe99930d04d739dcc6f18270b8f22a757c2fb007f9ac1164",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612221422.zip",
- "size": 524829,
- "notes": "Sync catches up by itself; Wear Engine re-application material",
- "published": "2026-12-22T14:22:09.550Z",
- "sig": "MEYCIQDTSpumo5g9yTN4HK+bFLKBsGPe/mf7poi62KYNMsGnmwIhAO/0uNzlw91/QGRUu/AY6qaKRkPKoy5AWb9JqCDW6Ujb"
+ "sha256": "b0a023a170d4a0177991ef47cfeb68383186bff860f5fbbdac314378eb881de3",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612231659.zip",
+ "size": 525496,
+ "notes": "One-set type and tie-break-only matches on every watch and the phone",
+ "published": "2026-12-23T16:59:38.446Z",
+ "sig": "MEQCIEgu6Azy8At8keuUy8eIABB5iv287sh5oLLqU4RfFPrFAiBBQDQ38bhAwCYBCF/TdYOpF3rhUWQhCNdoA5pNMDAzQw=="
 }
