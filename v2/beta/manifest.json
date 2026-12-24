@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612231659,
+ "version": 202612242151,
  "minNative": 2,
- "sha256": "b0a023a170d4a0177991ef47cfeb68383186bff860f5fbbdac314378eb881de3",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612231659.zip",
- "size": 525496,
- "notes": "One-set type and tie-break-only matches on every watch and the phone",
- "published": "2026-12-23T16:59:38.446Z",
- "sig": "MEQCIEgu6Azy8At8keuUy8eIABB5iv287sh5oLLqU4RfFPrFAiBBQDQ38bhAwCYBCF/TdYOpF3rhUWQhCNdoA5pNMDAzQw=="
+ "sha256": "8c7473f5c0dd78bdd244dd45a3160dbfe993616ba5f467737157e6e88f4adb7e",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612242151.zip",
+ "size": 525768,
+ "notes": "Short sets: choose 6 or 4 games per set on every watch, quick choice on the phone",
+ "published": "2026-12-24T21:51:20.732Z",
+ "sig": "MEYCIQCqkVOXvOBNQuTcA+5SgYGpjGaxxrPp6TAnCzEE6eVmAwIhANPgyG8hrey+uaECvk0+qefcxR7XU9im2f6evrw4mvX5"
 }
