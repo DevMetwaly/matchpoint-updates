@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612251513,
+ "version": 202612251614,
  "minNative": 2,
- "sha256": "50a209ff91d8fd3b8fae6d026dffb2b3e64f8f6c4ecf68339f06a510c13cf0ec",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612251513.zip",
- "size": 525999,
- "notes": "Amazfit: phone matches start by themselves; live score and Sync to phone",
- "published": "2026-12-25T15:13:16.934Z",
- "sig": "MEUCIG7EJX9EmaiZsNXXMnvLVVfmeim5aZEdwfEPKkvZZT8zAiEA9k6zz+Cr2PaPPglpQMJdatR6lYeplp36b8bJkGNK4jU="
+ "sha256": "ef65effdc1b547a7dfad7af533ef8fe7473f1f6587b85a24dc9b1339e8abbd2a",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612251614.zip",
+ "size": 526296,
+ "notes": "Amazfit: the watch is the source of truth; the phone speaks the watch's score",
+ "published": "2026-12-25T16:14:57.109Z",
+ "sig": "MEUCIQCbUbpWp1n3pbqnwguxH+yLGHHqYP9XK2feWz6JT0NLzQIgWuXiCXVGqmRIiwZ1JlmmJ2xyAezYCupwCMrWgMd+0dY="
 }
