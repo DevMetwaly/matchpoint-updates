@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612251500,
+ "version": 202612251513,
  "minNative": 2,
- "sha256": "4bcdea491b6ec46a45a256883d56c20455b26df8b47223c434f442ff44a1e189",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612251500.zip",
- "size": 525873,
- "notes": "Amazfit sync: matches go both ways through the Zepp app; phone shows the watch it finds",
- "published": "2026-12-25T15:00:38.243Z",
- "sig": "MEUCIF1qmUKapBnlbDWxsqUw5x1ss5ymGbqjh8mng9RTXyLaAiEAkNJB3hJwg81g08pFzmgaErpLHYNJJtAIVLyXic/i+Ss="
+ "sha256": "50a209ff91d8fd3b8fae6d026dffb2b3e64f8f6c4ecf68339f06a510c13cf0ec",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612251513.zip",
+ "size": 525999,
+ "notes": "Amazfit: phone matches start by themselves; live score and Sync to phone",
+ "published": "2026-12-25T15:13:16.934Z",
+ "sig": "MEUCIG7EJX9EmaiZsNXXMnvLVVfmeim5aZEdwfEPKkvZZT8zAiEA9k6zz+Cr2PaPPglpQMJdatR6lYeplp36b8bJkGNK4jU="
 }
