@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612252107,
+ "version": 202612260000,
  "minNative": 2,
- "sha256": "8da135316f71fa1936b31e376ebf86228cca01647931693ca2e6309865a5926c",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612252107.zip",
- "size": 526316,
- "notes": "Garmin: sync with the phone, same features as the other watches",
- "published": "2026-12-25T21:07:27.117Z",
- "sig": "MEYCIQClzBvSNoxQpQtNjE25Usw0sqWJsrQfmdYIiLLDyT6/SAIhAONOTgtcCWd1dj//K+4NkBOtiWdyhYUikCVD4WWd+J8d"
+ "sha256": "d32f190fa543e901e2aae0cc5c800ae0af13148dd9a0f30f2c6a4c01848e7244",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612260000.zip",
+ "size": 526361,
+ "notes": "Xiaomi: sync with the phone, same features as the other watches",
+ "published": "2026-12-26T00:00:57.299Z",
+ "sig": "MEUCIQD1+j5cbSIVtebGrdKc8kf5nzGL5+ThhmkuvkqxCs61cgIgJVui1cDLutYwkjK9zq46x4rdHfVGOEgevWgErLo+3X4="
 }
