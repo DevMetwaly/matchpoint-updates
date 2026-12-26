@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612260000,
+ "version": 202612261407,
  "minNative": 2,
- "sha256": "d32f190fa543e901e2aae0cc5c800ae0af13148dd9a0f30f2c6a4c01848e7244",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612260000.zip",
- "size": 526361,
- "notes": "Xiaomi: sync with the phone, same features as the other watches",
- "published": "2026-12-26T00:00:57.299Z",
- "sig": "MEUCIQD1+j5cbSIVtebGrdKc8kf5nzGL5+ThhmkuvkqxCs61cgIgJVui1cDLutYwkjK9zq46x4rdHfVGOEgevWgErLo+3X4="
+ "sha256": "66fb9d1e57cd505cb53e4ab51436b6b4e962bf7ebf2bdecef6e593806297b069",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612261407.zip",
+ "size": 526421,
+ "notes": "Watch status is the same for every brand: Waiting for watch",
+ "published": "2026-12-26T14:07:41.861Z",
+ "sig": "MEQCICeQaRMorb9x5J7Jr0lP7IprmvlD3yXXRlcBpuic7gOpAiAQCAayj2IFYzM8RTSbRXdTuTcQFlFxU8wyP5QsRGzDyA=="
 }
