@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612290840,
+ "version": 202612291208,
  "minNative": 2,
- "sha256": "3266b783f49a02649002f9f390c2c1cf8c1cfc2985bad2509fa53d6658dfe304",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612290840.zip",
- "size": 531102,
- "notes": "All watches: take a started match from the phone, and say when a match has to wait",
- "published": "2026-12-29T08:40:22.813Z",
- "sig": "MEYCIQCkUcbo0vAST+zct2/hfKhdT6uuXbUSIgD3uwPfnMQqlQIhAKyBj/qS39mi7B+KIIlMVTg79Cr+0gabMLINtOIbmZsu"
+ "sha256": "cac6e5bf51f1bab914a90ee47a0dafadb10deee958da8a5f447eace1a8f36fcb",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612291208.zip",
+ "size": 532751,
+ "notes": "Fix watch and phone sync gaps, add the match-in-progress notification",
+ "published": "2026-12-29T12:08:02.888Z",
+ "sig": "MEYCIQCZjeECFVUJEdTk8ljsKJ/mmUvwOszCVcJbA3+lLAjOlQIhAMBxupNFn/Vao8CG8gppsLxEfh286PbM3vXNURolKgzu"
 }
