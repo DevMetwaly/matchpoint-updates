@@ -1,12 +1,12 @@
 {
  "line": 2,
  "app": "2.1.0",
- "version": 202612261407,
+ "version": 202612290840,
  "minNative": 2,
- "sha256": "66fb9d1e57cd505cb53e4ab51436b6b4e962bf7ebf2bdecef6e593806297b069",
- "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612261407.zip",
- "size": 526421,
- "notes": "Watch status is the same for every brand: Waiting for watch",
- "published": "2026-12-26T14:07:41.861Z",
- "sig": "MEQCICeQaRMorb9x5J7Jr0lP7IprmvlD3yXXRlcBpuic7gOpAiAQCAayj2IFYzM8RTSbRXdTuTcQFlFxU8wyP5QsRGzDyA=="
+ "sha256": "3266b783f49a02649002f9f390c2c1cf8c1cfc2985bad2509fa53d6658dfe304",
+ "url": "https://devmetwaly.github.io/matchpoint-updates/bundles/web-202612290840.zip",
+ "size": 531102,
+ "notes": "All watches: take a started match from the phone, and say when a match has to wait",
+ "published": "2026-12-29T08:40:22.813Z",
+ "sig": "MEYCIQCkUcbo0vAST+zct2/hfKhdT6uuXbUSIgD3uwPfnMQqlQIhAKyBj/qS39mi7B+KIIlMVTg79Cr+0gabMLINtOIbmZsu"
 }
