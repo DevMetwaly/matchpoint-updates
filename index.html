@@ -1,1 +1,219 @@
-<!doctype html><meta charset="utf-8"><title>MatchPoint updates</title><p>Signed update files for the MatchPoint app. Each app version line only reads its own folder.</p><table border="1" cellpadding="4"><tr><th>App line</th><th>Channel</th><th>Screens version</th><th>Built from</th><th>Notes</th></tr><tr><td>2.x</td><td>stable</td><td>202612211906</td><td>2.1.0</td><td>Updates per app version</td></tr><tr><td>2.x</td><td>beta</td><td>202612291208</td><td>2.1.0</td><td>Fix watch and phone sync gaps, add the match-in-progress notification</td></tr></table>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MatchPoint: padel and tennis scorer for your watch</title>
+<meta name="description" content="Keep the score of padel and tennis matches on your watch. Tap to score, hold to undo, and follow every point on your phone.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="MatchPoint: padel and tennis scorer for your watch">
+<meta property="og:description" content="Tap to score, hold to undo, and follow every point on your phone.">
+<meta property="og:image" content="https://devmetwaly.github.io/matchpoint-updates/img/icon.png">
+<link rel="canonical" href="https://devmetwaly.github.io/matchpoint-updates/">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<style>
+:root{--court:#0f3b2b;--line:#3d6a5a;--deep:#08140f;--row:#173a2c;--ball:#d7f24a;--ink:#0d1a04;--soft:#bfccc5;--a:#123a5e;--b:#5a2a0c;--pale:#e8efe9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;color-scheme:dark;background:var(--deep);color:#fff;font:17px/1.55 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-stretch:114%;font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(30px,3.8vw,46px)}
+h3{font-size:20px;line-height:1.25;margin:0 0 6px}p{margin:0;max-width:62ch}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--ball);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:26px;background:var(--ball);color:var(--ink);font-weight:700;text-decoration:none;border:0;font-size:17px;font-family:inherit;cursor:pointer}
+.btn.line{background:none;color:#fff;box-shadow:inset 0 0 0 2px #7c9c8f}
+
+header{position:relative;background:var(--court);overflow:hidden;padding:0 max(5vw,16px)}
+nav{display:flex;align-items:center;gap:8px 26px;padding:18px 0;position:relative;z-index:2}
+nav b{display:flex;align-items:center;gap:12px;font-size:20px;font-stretch:110%;margin-right:auto}
+nav img{width:40px;border-radius:10px}nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{color:var(--ball)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:min(720px,84vh);position:relative}
+.hero .txt{position:relative;z-index:2;display:grid;gap:24px;padding-block:40px}
+.hero p{font-size:19px;color:#dbe6e0;max-width:44ch}.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* the court, seen from above; the net runs behind the watch */
+.court i{position:absolute;background:var(--line)}
+.court{position:absolute;inset:-60px -40px -60px 46%}
+.court i:nth-child(1){left:0;top:0;bottom:0;width:4px}
+.court i:nth-child(2){left:0;right:0;top:22%;height:4px}
+.court i:nth-child(3){left:0;right:0;bottom:22%;height:4px}
+.court i:nth-child(4){left:50%;top:22%;bottom:22%;width:4px}
+.court i:nth-child(5){left:-34px;right:0;top:calc(50% - 4px);height:8px;background:#86a197}
+.stage{position:relative;display:grid;justify-items:center;align-self:stretch;align-content:center}
+.watch{position:relative;width:min(300px,68vw);aspect-ratio:408/480;padding:13px;border-radius:27%/23%;background:linear-gradient(135deg,#eef2f5,#9aa6b2 45%,#56616e);box-shadow:26px 30px 0 #0003,inset 0 0 0 2px #ffffff55;z-index:1}
+.stage::before{content:"";position:absolute;left:50%;transform:translateX(-50%);width:min(200px,46vw);top:-200px;bottom:-200px;background:linear-gradient(90deg,#151d29,#2e3a4b 45%,#151d29)}
+.crown{position:absolute;right:-11px;top:34%;width:13px;height:62px;border-radius:0 7px 7px 0;background:linear-gradient(#aab5c0,#5d6875)}
+.face{height:100%;border-radius:24%/20%;overflow:hidden;background:#000;display:grid;grid-template-rows:1fr 50px 1fr;user-select:none;-webkit-user-select:none;position:relative}
+.half{border:0;color:#fff;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;touch-action:manipulation;-webkit-touch-callout:none;padding:8px}
+#hb{flex-direction:column-reverse}
+#ha{background:var(--a)}#hb{background:var(--b)}.half:active{filter:brightness(1.25)}.half:focus-visible{outline-offset:-8px;border-radius:40px}
+.half b{font-size:76px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums}.half span{font-size:16px;display:flex;gap:7px;align-items:center;min-height:22px}
+#ha span{color:#cfe1ff}#hb span{color:#ffd9bf}
+.srv span::before{content:"";width:15px;height:15px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3ffa8,var(--ball) 55%,#9dbb1f)}
+#bar{display:grid;place-items:center;background:var(--pale);color:var(--court);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums}
+#bar.hot{background:#facc15;color:#000}#bar.un{background:var(--ball);color:var(--ink)}
+.try{position:relative;z-index:2;margin-top:22px;background:var(--deep);border-radius:24px;padding:6px 8px 6px 20px;display:flex;align-items:center;gap:14px;font-size:15px}
+.try button{min-height:44px;border-radius:20px;border:0;background:var(--row);color:#fff;font:600 15px Archivo,sans-serif;padding:0 16px;cursor:pointer}
+
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 28px;margin-top:52px}
+.shots img{width:100%;max-width:250px;border-radius:22%/19%;box-shadow:0 0 0 7px #1c2620,0 0 0 9px #53625a;margin:9px 9px 26px}
+.shots p,.pts p{color:var(--soft);font-size:16px}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:56px;padding-top:36px;border-top:2px solid var(--row)}
+
+.hand{background:linear-gradient(var(--a) 0 50%,var(--b) 50%);position:relative;padding-block:0}
+.hand .in{display:grid;grid-template-rows:1fr 1fr}
+.hand section{padding:clamp(48px,6vw,84px) 0;display:grid;grid-template-columns:1fr 1.1fr;gap:24px 56px;align-items:center}
+.hand section p{font-size:18px}.hand section:first-child p{color:#dbe8fb}.hand section:last-child p{color:#ffe6d5}
+.hand::after{content:"The score stays the same on both";position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);background:var(--pale);color:var(--court);font-weight:700;text-align:center;padding:9px 16px}
+
+.phone{background:var(--pale);color:#10231b;color-scheme:light}
+.phone .in{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.phone ul{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:20px}.phone li p{color:#41564c;font-size:16px}
+.fan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.fan img{border-radius:22px;border:6px solid #10231b;width:100%}.fan img:nth-child(1),.fan img:nth-child(3){margin-top:64px}
+
+.get{background:var(--court)}
+.stores{list-style:none;margin:44px 0 0;padding:0;border-top:2px solid var(--line)}
+.stores li{display:grid;grid-template-columns:1.1fr 1.4fr auto;gap:6px 28px;align-items:center;padding:20px 0;border-bottom:2px solid var(--line)}
+.stores h3{margin:0}.stores p{color:#cfdcd5;font-size:16px}
+.soon{min-height:48px;padding:0 22px;border-radius:24px;border:2px dashed #7c9c8f;display:inline-flex;align-items:center;color:#dbe6e0;font-weight:600;font-size:16px}
+.stores .btn{min-height:48px}
+
+.talk .in{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.talk p{color:var(--soft);margin-top:18px}.mail{display:block;font-size:clamp(17px,2vw,22px);font-weight:700;margin:22px 0 18px;overflow-wrap:anywhere;color:var(--ball)}
+footer{border-top:2px solid var(--row);padding:26px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--soft);font-size:15px;align-items:center}footer span{margin-right:auto}footer a{min-height:44px;display:inline-flex;align-items:center}.dev{color:#fff;font-weight:700}
+
+@media(max-width:820px){
+ .hero,.phone .in,.talk .in{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.hero .txt{padding:28px 0 40px}
+ .court{inset:46% -40px -60px 8%}.court i:nth-child(5){top:52%}.stage{padding:84px 0 40px}.stage::before{top:0;border-radius:44px 44px 0 0}
+ .shots{grid-template-columns:repeat(2,minmax(0,1fr))}.pts{grid-template-columns:minmax(0,1fr)}
+ .hand section{grid-template-columns:minmax(0,1fr);align-content:center;gap:16px;padding-block:60px}
+ .stores li{grid-template-columns:minmax(0,1fr) auto}.stores p{grid-row:2;grid-column:1/-1}
+}
+@media(max-width:560px){nav a{display:none}nav a.keep{display:flex}.shots{gap:30px 14px}.shots img{margin:7px 6px 20px;width:calc(100% - 12px)}.fan{gap:8px}.fan img{border-width:4px;border-radius:14px}.fan img:nth-child(1),.fan img:nth-child(3){margin-top:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="in">
+  <nav><b><img src="img/icon.png" alt="" width="40" height="40">MatchPoint</b><a href="#watch">Watch</a><a href="#phone">Phone</a><a href="#contact">Contact</a><a class="keep" href="#get">Get the app</a></nav>
+  <div class="hero">
+   <div class="txt">
+    <h1>Keep score from your wrist</h1>
+    <p>MatchPoint scores your padel and tennis matches on your watch. Tap a half for a point, hold to undo, and follow it all on your phone.</p>
+    <div class="cta"><a class="btn" href="#get">Get the app</a><a class="btn line" href="#watch">See how it works</a></div>
+   </div>
+   <div class="stage">
+    <div class="court" style="inset:-60px -60vw -60px -20px" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="watch"><div class="crown"></div>
+     <div class="face" id="face">
+      <button class="half" id="ha" aria-label="Point for Team A"><span>Team A</span><b>30</b></button>
+      <div id="bar" role="status">6-4 · 5-3</div>
+      <button class="half" id="hb" aria-label="Point for Team B"><span>Team B</span><b>15</b></button>
+     </div></div>
+    <div class="try"><span>Try it: tap a half, hold to undo</span><button id="undo">Undo</button></div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<div class="band" id="watch"><div class="in">
+ <h2>Everything you need during play</h2>
+ <div class="shots">
+  <div><img src="img/watch-home.webp" width="408" height="480" alt="Watch home screen with Start padel, Tennis and Custom"><h3>One tap to start</h3><p>Pick padel or tennis and play. The button already shows your rules.</p></div>
+  <div><img src="img/watch-rules.webp" width="408" height="480" alt="Watch screen with match rules and Start and save"><h3>Your rules, remembered</h3><p>Sets, golden point, deciding set, first serve. Save them once.</p></div>
+  <div><img src="img/watch-undo.webp" width="408" height="480" alt="Watch score screen saying Point undone"><h3>Hold to undo</h3><p>Wrong side? Take the point back, all the way to the first one.</p></div>
+  <div><img src="img/watch-again.webp" width="408" height="480" alt="Watch screen offering Save, play again"><h3>Save, play again</h3><p>File the match and start the next with the same rules.</p></div>
+ </div>
+ <div class="pts">
+  <div><h3>Calls the big moments</h3><p>Deuce, set point, match point, tie-break and change of ends, with a buzz on your wrist.</p></div>
+  <div><h3>Works without a phone</h3><p>Leave it in the bag. Recent matches stay in History and sync when the phone is near.</p></div>
+  <div><h3>History you control</h3><p>See recent results on the watch. Delete one match, or all of them.</p></div>
+ </div>
+</div></div>
+
+<div class="band hand"><div class="in">
+ <section><h2>The watch scores, the phone follows</h2><p>Every point, and every undo, shows on the phone as you play. Prop it by the court as a scoreboard.</p></section>
+ <section><h2>Too busy to tap? Hand it over</h2><p>Disconnect the watch in the phone’s menu and let someone else score on the phone. Send the match back to the watch when you’re ready.</p></section>
+</div></div>
+
+<div class="band phone" id="phone"><div class="in">
+ <div><h2>The whole story, on your phone</h2>
+ <ul>
+  <li><h3>A scoreboard you can read from the court</h3><p>Two big halves, with set point and match point alerts.</p></li>
+  <li><h3>Players and teams</h3><p>Singles or doubles, friendly or tournament.</p></li>
+  <li><h3>Insights</h3><p>Win rate, streaks, best partner, head-to-head and a leaderboard.</p></li>
+  <li><h3>Yours to keep</h3><p>Share a result as an image, back up your data, or export it to a spreadsheet.</p></li>
+ </ul></div>
+ <div class="fan"><img src="img/phone-matches.webp" width="540" height="1200" alt="Phone app: list of matches"><img src="img/phone-live.webp" width="540" height="1200" alt="Phone app: live scoreboard at deuce"><img src="img/phone-insights.webp" width="540" height="1200" alt="Phone app: insights and leaderboard"></div>
+</div></div>
+
+<div class="band get" id="get"><div class="in">
+ <h2>Get MatchPoint</h2>
+ <ul class="stores" id="stores"></ul>
+</div></div>
+
+<div class="band talk" id="contact"><div class="in">
+ <div><h2>Questions or a problem?</h2><p>Write to us. Tell us your watch and phone model if something isn’t working.</p>
+  <a class="mail" href="mailto:devmetwaly.apps%2Bmatchpoint@gmail.com?subject=MatchPoint">devmetwaly.apps+matchpoint@gmail.com</a></div>
+ <div><h2>Private by design</h2><p>No account, no ads, no usage tracking. Your matches and players stay on your own devices. If the phone app fails it sends a technical crash report, which you can turn off in Settings.</p>
+  <p><a href="https://devmetwaly.github.io/matchpoint-updates/privacy">Read the privacy policy</a></p></div>
+</div></div>
+</main>
+<footer><div class="in"><span>Developed by <a class="dev" href="https://github.com/DevMetwaly">DevMetwaly on GitHub</a></span><a href="#get">Get the app</a><a href="https://devmetwaly.github.io/matchpoint-updates/privacy">Privacy policy</a></div></footer>
+
+<script>
+{
+// Store links: put the address in url when the app is live. Empty shows "Coming soon".
+const STORES=[
+ {name:'Android phone',about:'The phone app, for every watch below. On Huawei AppGallery.',url:''},
+ {name:'Huawei watch',about:'WATCH FIT and GT sports watches. On Huawei AppGallery.',url:''},
+ {name:'Amazfit',about:'Amazfit watches with Zepp OS. In the Zepp app store.',url:''},
+ {name:'Garmin',about:'Forerunner, fēnix, Venu, vívoactive and more. On Connect IQ.',url:''}];
+document.getElementById('stores').innerHTML=STORES.map(s=>`<li><h3>${s.name}</h3><p>${s.about}</p>${s.url?`<a class="btn" href="${s.url}">Get it</a>`:'<span class="soon">Coming soon</span>'}</li>`).join('');
+
+// The working watch: best of 3, advantage, tie-break at 6-6.
+const $=i=>document.getElementById(i),copy=x=>JSON.parse(JSON.stringify(x));
+const START={p:[2,1],g:[5,3],s:[[6,4]],v:0,over:-1};
+let m=copy(START),past=[],note='',timer=0;
+const won=(m,t)=>m.s.filter(x=>x[t]>x[1-t]).length;
+function play(o,t){
+ const m=copy(o),u=1-t,tb=m.g[0]===6&&m.g[1]===6;
+ m.p[t]++;
+ if(tb&&(m.p[0]+m.p[1])%2)m.v=1-m.v;
+ if(m.p[t]>=(tb?7:4)&&m.p[t]-m.p[u]>=2){
+  m.p=[0,0];m.g[t]++;if(!tb)m.v=1-m.v;
+  if(tb||(m.g[t]>=6&&m.g[t]-m.g[u]>=2)){m.s.push(m.g);if(won(m,t)===2)m.over=t;else m.g=[0,0]}
+ }
+ return m;
+}
+function show(){
+ const tb=m.g[0]===6&&m.g[1]===6,[a,b]=m.p,pt=(x,y)=>tb?x:x>=3&&y>=3?(x>y?'Ad':'40'):[0,15,30,40][x];
+ $('ha').lastElementChild.textContent=m.over<0?pt(a,b):won(m,0);$('hb').lastElementChild.textContent=m.over<0?pt(b,a):won(m,1);
+ $('ha').classList.toggle('srv',m.over<0&&m.v===0);$('hb').classList.toggle('srv',m.over<0&&m.v===1);
+ let t=m.s.concat(m.over<0?[m.g]:[]).map(x=>x.join('-')).join(' · '),c='';
+ if(m.over>=0){t='Team '+'AB'[m.over]+' won';c='hot'}
+ else for(const k of[0,1]){const n=play(m,k);if(n.over>=0){t='MATCH POINT';c='hot'}else if(n.s.length>m.s.length&&c!=='hot'){t='SET POINT';c='hot'}}
+ if(!c&&!tb&&a>=3&&a===b)t='DEUCE';
+ if(note){t=note;c='un'}
+ $('bar').textContent=t;$('bar').className=c;
+}
+function say(t){note=t;clearTimeout(timer);timer=setTimeout(()=>{note='';show()},1200)}
+function point(t){note='';if(m.over>=0){m=copy(START);past=[]}else{past.push(m);m=play(m,t)}show()}
+function undo(){if(past.length){m=past.pop();say('Point undone')}else say('Nothing to undo');show()}
+for(const[id,t]of[['ha',0],['hb',1]]){
+ const e=$(id);let hold=0,held=false;
+ e.addEventListener('pointerdown',()=>{held=false;hold=setTimeout(()=>{held=true;undo()},550)});
+ for(const k of['pointerup','pointerleave','pointercancel'])e.addEventListener(k,()=>clearTimeout(hold));
+ e.addEventListener('click',()=>{if(held){held=false;return}point(t)});
+ e.addEventListener('contextmenu',x=>x.preventDefault());
+}
+$('undo').addEventListener('click',undo);
+show();
+}
+</script>
+</body>
+</html>
