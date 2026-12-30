@@ -2,56 +2,76 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MatchPoint privacy policy</title>
+<meta name="description" content="What the MatchPoint watch and phone apps store, where it stays, and how to turn crash reports off.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://devmetwaly.github.io/matchpoint-updates/privacy">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
-  body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#14231c;background:#f6faf7}
-  h1{font-size:28px;margin-bottom:4px} h2{font-size:19px;margin-top:28px} .muted{color:#5b6b63}
+/* Same look as index.html: keep the header, footer and colours of both pages in step. */
+:root{--court:#0f3b2b;--line:#3d6a5a;--deep:#08140f;--row:#173a2c;--ball:#d7f24a;--ink:#0d1a04;--soft:#bfccc5;--a:#123a5e;--b:#5a2a0c;--pale:#e8efe9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:var(--deep);color:#fff;font:17px/1.6 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-stretch:114%;font-weight:800;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,60px)}
+p{margin:0;max-width:66ch}a{color:inherit}img{display:block}
+:focus-visible{outline:3px solid var(--ball);outline-offset:3px;border-radius:6px}
+.in{max-width:1180px;margin:auto}
+header{position:relative;background:var(--court);overflow:hidden;padding:0 max(5vw,16px)}
+nav{display:flex;align-items:center;gap:8px 26px;padding:18px 0;position:relative;z-index:2}
+nav a{text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{color:var(--ball)}
+nav .home{gap:12px;font-size:20px;font-weight:700;font-stretch:110%;margin-right:auto}nav img{width:40px;border-radius:10px}
+.top{position:relative;z-index:2;display:grid;gap:20px;padding:clamp(36px,6vw,80px) 0 clamp(48px,7vw,92px)}
+.top p{font-size:19px;color:#fff}.top .muted{font-size:16px;color:#cfdcd5}
+.court i{position:absolute;background:var(--line)}
+.court i:nth-child(1){left:74%;top:0;bottom:0;width:4px}
+.court i:nth-child(2){left:74%;right:0;top:34%;height:4px}
+.court i:nth-child(3){left:87%;top:34%;bottom:0;width:4px}
+main{background:var(--pale);color:#10231b;color-scheme:light;padding:clamp(20px,4vw,48px) max(5vw,16px) clamp(48px,7vw,92px)}
+section{display:grid;grid-template-columns:1fr 2fr;gap:14px 56px;padding:34px 0;border-bottom:2px solid #c6d3cb}
+section:last-child{border:0;padding-bottom:0}
+section h2{font-size:clamp(23px,2.3vw,28px);line-height:1.15}
+section ul{margin:0;padding:0;list-style:none;display:grid;gap:16px;max-width:66ch}
+section a{font-weight:700;overflow-wrap:anywhere}
+footer{border-top:2px solid var(--row);padding:26px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;color:var(--soft);font-size:15px;align-items:center}footer span{margin-right:auto}footer a{min-height:44px;display:inline-flex;align-items:center}.dev{color:#fff;font-weight:700}
+@media(max-width:820px){section{grid-template-columns:minmax(0,1fr)}.court{display:none}}
+@media(max-width:560px){nav a{display:none}nav a.home,nav a.keep{display:flex}}
 </style>
 </head>
 <body>
-<p><a href="https://devmetwaly.github.io/matchpoint-updates/">MatchPoint home</a></p>
-<h1>MatchPoint privacy policy</h1>
-<p class="muted">Applies to the MatchPoint apps for Android phones, Huawei watches, Wear OS, Garmin, Amazfit (Zepp OS) and Xiaomi watches. Last updated: 30 December 2026.</p>
-
-<h2>Short version</h2>
+<header>
+ <div class="court" aria-hidden="true"><i></i><i></i><i></i></div>
+ <div class="in">
+  <nav><a class="home" href="./"><img src="img/icon.png" alt="" width="40" height="40">MatchPoint</a><a href="./#watch">Watch</a><a href="./#phone">Phone</a><a href="./#contact">Contact</a><a class="keep" href="./#get">Get the app</a></nav>
+  <div class="top"><h1>Privacy policy</h1>
 <p>There is no account, no advertising and no usage tracking. Your matches, players and names stay on your own devices. If the phone app fails, it sends us a technical crash report so we can fix it; you can turn this off in Settings &gt; Help.</p>
-
-<h2>What the apps store, and where</h2>
-<ul>
+<p class="muted">Applies to the MatchPoint apps for Android phones, Huawei watches, Wear OS, Garmin, Amazfit (Zepp OS) and Xiaomi watches. Last updated: 30 December 2026.</p></div>
+ </div>
+</header>
+<main><div class="in">
+<section><h2>What the apps store, and where</h2><div><ul>
   <li><b>On the watch:</b> the match being played, your saved match setups and your recent matches. They never leave the watch, except to go to your own phone as described below.</li>
   <li><b>On the phone:</b> matches, the players and teams you type in, and your settings. Player details (for example a name or nickname) are only what you choose to enter, and they stay on the phone. If you use Android's own backup, Android may keep a copy of the app's data in your Google account; we cannot see it.</li>
   <li><b>Between your watch and your phone:</b> when the phone app is installed, scores and match setups are sent directly between your own watch and your own phone through the watch maker's own phone app (Huawei Health, Zepp, Garmin Connect, Mi Fitness or Wear OS). We do not receive them.</li>
-</ul>
-
-<h2>Crash reports and problem reports</h2>
-<ul>
+</ul></div></section>
+<section><h2>Crash reports and problem reports</h2><div><ul>
   <li><b>Automatic crash reports (phone):</b> when the app crashes or meets an error, it sends the type of error and where in the app it happened, the app version, the phone model, the Android version, technical details of the phone such as free memory and language, and a short list of recent sync events (types, times and match numbers). Errors your watch app noted are passed to the phone and included. The report has no player or match names, no scores, no location, no account and no user ID. We use it only to find and fix faults. It is processed for us by <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.), whose servers, like any web server, see the IP address the report comes from.</li>
   <li><b>Turning it off:</b> Settings &gt; Help &gt; Send crash reports. With it off, nothing is sent.</li>
   <li><b>Report a problem:</b> opens your own email app with a report you can read, change and send, or not. We receive your email address and what you write only if you send it, and use them only to answer you and fix the problem.</li>
-</ul>
-
-<h2>Internet use</h2>
-<p>The watch apps do not use the internet. Apart from crash reports, the phone app may download signed updates of its own screens from our update page. That request carries no personal data. The update page is hosted on GitHub Pages, which, like any web server, sees technical details such as the IP address under GitHub's own privacy statement; we receive no logs from it.</p>
-
-<h2>Backups and sharing</h2>
-<p>Backup files, CSV exports and shared result images are created only when you ask for them, and go only where you send them.</p>
-
-<h2>Permissions</h2>
-<ul>
+</ul></div></section>
+<section><h2>Internet use</h2><div><p>The watch apps do not use the internet. Apart from crash reports, the phone app may download signed updates of its own screens from our update page. That request carries no personal data. The update page is hosted on GitHub Pages, which, like any web server, sees technical details such as the IP address under GitHub's own privacy statement; we receive no logs from it.</p></div></section>
+<section><h2>Backups and sharing</h2><div><p>Backup files, CSV exports and shared result images are created only when you ask for them, and go only where you send them.</p></div></section>
+<section><h2>Permissions</h2><div><ul>
   <li>Vibration: to buzz on a point and on alerts.</li>
   <li>Notifications (phone): to show the score of a running match and to tell you when a result arrives from the watch.</li>
   <li>Running in the background (phone): only while your watch is scoring a match, so its score keeps arriving with the screen off. You can turn it off in Settings.</li>
   <li>Communication with your watch: to exchange scores with your own paired devices.</li>
-</ul>
-
-<h2>Children</h2>
-<p>MatchPoint is suitable for all ages and does not knowingly collect personal details from children.</p>
-
-<h2>Deleting your data</h2>
-<p>Uninstalling the app deletes its data from that device. On the phone you can also delete single matches and players inside the app.</p>
-
-<h2>Contact</h2>
-<p>Questions: <a href="mailto:devmetwaly.apps%2Bmatchpoint@gmail.com">devmetwaly.apps+matchpoint@gmail.com</a></p>
+</ul></div></section>
+<section><h2>Children</h2><div><p>MatchPoint is suitable for all ages and does not knowingly collect personal details from children.</p></div></section>
+<section><h2>Deleting your data</h2><div><p>Uninstalling the app deletes its data from that device. On the phone you can also delete single matches and players inside the app.</p></div></section>
+<section><h2>Contact</h2><div><p>Questions: <a href="mailto:devmetwaly.apps%2Bmatchpoint@gmail.com">devmetwaly.apps+matchpoint@gmail.com</a></p></div></section>
+</div></main>
+<footer><div class="in"><span>Developed by <a class="dev" href="https://github.com/DevMetwaly">DevMetwaly on GitHub</a></span><a href="./#get">Get the app</a><a href="privacy" aria-current="page">Privacy policy</a></div></footer>
 </body>
 </html>
